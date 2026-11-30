@@ -184,4 +184,5 @@ Arrows show relationships
 
 - Triggers automatically handle logging and auditing
 - Stored procedures simplify querying hospital data
-- Always backup your database before making structural changes
+- Always backup your database before making structural changes in the base
+- 
